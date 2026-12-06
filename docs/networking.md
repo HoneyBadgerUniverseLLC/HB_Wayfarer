@@ -1,0 +1,2 @@
+# Networking
+Prefer wired PCMCIA Ethernet on trusted LAN. Identify interface with ifconfig -a and driver with dmesg. Configure DHCP using the release's documented network service. Verify default route, DNS, and outbound HTTPS where supported. Use SSH keys and SFTP from Mac; no router port forwarding. Older TLS or memory limitations may require Mac-side downloads. Record actual adapter and link results.
