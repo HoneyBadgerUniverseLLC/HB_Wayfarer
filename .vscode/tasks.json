@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Host Life tests",
+      "type": "shell",
+      "command": "make test",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "Inspect cross-build script (read only)",
+      "type": "shell",
+      "command": "cat scripts/build-toolchain.sh",
+      "problemMatcher": []
+    }
+  ]
+}

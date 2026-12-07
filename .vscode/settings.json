@@ -1,0 +1,10 @@
+{
+  "files.trimTrailingWhitespace": true,
+  "files.exclude": {
+    "**/build": true
+  },
+  "search.exclude": {
+    "**/upstream": true,
+    "**/build": true
+  }
+}
