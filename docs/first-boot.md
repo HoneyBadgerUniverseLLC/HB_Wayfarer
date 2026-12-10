@@ -7,7 +7,10 @@
 - Ethernet is detected but not attached. Preserve the working card and
   netbsd.gen unchanged.
 
-## Separate 2 GB CF card (planned, not yet tested)
+## Separate 2 GB CF card (initial migration plan)
+
+The physical V2 layout subsequently passed boot and shared-storage tests;
+see [December 9 qualification](cf-qualification-20261209.md).
 
 1. Back up Windows CE RAM data and settings. Booting NetBSD may reset CE.
 2. Remove the working 512 MB card before preparing the spare.
@@ -27,7 +30,7 @@
    `swapctl -l`, and dmesg. Test keyboard, display, and storage.
 7. If the new card fails, power down and reinstall the unchanged baseline.
 
-All migration steps are pending physical verification. No disk-writing
+The V2 results supersede the initial migration plan above. No disk-writing
 commands are supplied or authorized by this document.
 
 Reference: https://wiki.netbsd.org/tutorials/how_to_install_netbsd_on_hpcsh/
