@@ -1,10 +1,13 @@
-# HB NetBSD/SuperH
+# HB Wayfarer
 
-NetBSD/hpcsh research on the HP 620LX. NetBSD 10.2 has booted on original hardware; networking and native application testing are ongoing.
+Bringing Unix to forgotten handhelds.
 
-[Hardware](docs/hardware.md) | [First boot](docs/first-boot.md) | [Networking](docs/networking.md) | [Qualification](docs/qualification.md)
+Hardware research, NetBSD integration and native application development for vintage handheld computers, starting with the HP Jornada 620LX (SuperH).
 
-Development work, not a replacement NetBSD distribution.
+NetBSD 10.2/hpcsh boots on original hardware from a 2 GB CompactFlash card with a shared Windows CE FAT16 partition. File exchange from NetBSD to Windows CE has been tested. Networking and native application testing are ongoing.
 
-NetBSD 10.2 boots from a 2 GB CF card with a shared Windows CE FAT16
-partition. See [hardware qualification](docs/cf-qualification-20261209.md).
+[Hardware](docs/hardware.md) | [First boot](docs/first-boot.md) | [Networking](docs/networking.md) | [Qualification](docs/qualification.md) | [2 GB CF qualification](docs/cf-qualification-20261209.md) | [Development plan](docs/development-plan.md)
+
+Wayfarer is a research and development project, not a new BSD distribution. Previously named HB NetBSD/SuperH.
+
+Honey Badger Universe LLC.
